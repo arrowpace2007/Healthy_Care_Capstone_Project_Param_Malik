@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - HealthyCare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">HealthyCare</div>
+        <ul class="nav-links">
+            <li><div class="home"><a href="index.html">Home</a></div></li>
+            <li><div class="services"><a href="index.html#services">Services</a></div></li>
+            <li><div class="about"><a href="index.html#about">About</a></div></li>
+            <li><div class="contact"><a href="index.html#contact">Contact</a></div></li>
+            <li><div class="book"><a href="#" class="nav-btn">Book Now</a></div></li>
+        </ul>
+    </nav>
+
+    <section class="contact-section">
+        
+        <div class="contact-container">
+            <h2 class="section-title1">Book Appointment</h2>
+            <p>
+                Select a date and department to schedule your visit.
+            </p>
+            
+            <form class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Patient Name</label>
+                    <input type="text" id="name" placeholder="e.g. Aditi Sharma" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateInput">Preferred Date</label>
+                    <input type="date" id="dateInput" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="doctorInput">Select Department</label>
+                    <select id="doctorInput">
+                        <option value="General Health">General Health</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Dental">Dental</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                    </select>
+                </div>
+
+                <button type="button" id="bookBtn" class="hero-btn" style="width: 100%; border: none; margin-top: 10px;">
+                    Confirm Booking
+                </button>
+
+                <p id="bookingMessage" style="color: #464940; font-weight: bold; margin-top: 20px; font-size: 1.2rem;"></p>
+            </form>
+        </div>
+    </section>
+
+    <script src="appointment.js"></script>
+</body>
+</html>
