@@ -267,3 +267,44 @@ p {
         padding: 30px 20px;
     }
 }
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 20px;
+        gap: 10px;
+    }
+    .nav-links li, .nav-links div {
+        width: 100%;
+        justify-content: center;
+    }
+    .hero {
+        flex-direction: column-reverse;
+        padding: 30px 20px;
+        text-align: center;
+        height: auto;
+    }
+    .hero-text {
+        padding-right: 0;
+    }
+    .hero-img img {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+        margin-bottom: 20px;
+    }
+    .services-container {
+        grid-template-columns: 1fr; 
+    }
+    .h1_1, .h1_2 {
+        font-size: 35px;
+    }
+    .section-title, .section-title1 {
+        font-size: 2rem;
+    }
+}
